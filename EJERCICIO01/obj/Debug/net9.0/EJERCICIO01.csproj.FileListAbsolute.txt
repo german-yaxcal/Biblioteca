@@ -1,0 +1,14 @@
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\bin\Debug\net9.0\EJERCICIO01.exe
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\bin\Debug\net9.0\EJERCICIO01.deps.json
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\bin\Debug\net9.0\EJERCICIO01.runtimeconfig.json
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\bin\Debug\net9.0\EJERCICIO01.dll
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\bin\Debug\net9.0\EJERCICIO01.pdb
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.AssemblyInfoInputs.cache
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.AssemblyInfo.cs
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.csproj.CoreCompileInputs.cache
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.dll
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\refint\EJERCICIO01.dll
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.pdb
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\EJERCICIO01.genruntimeconfig.cache
+C:\Users\profe\Desktop\EJERCICIO-PO\EJERCICIO01\obj\Debug\net9.0\ref\EJERCICIO01.dll
